@@ -1,0 +1,7 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{background:#E9E9E7 radial-gradient(1200px 700px at 15% 10%,#fff 0,transparent 60%),radial-gradient(900px 600px at 90% 90%,#d6d6d3 0,transparent 60%);color:#171717;min-height:100vh}
+.card{@apply bg-white rounded-xl2 border border-black/10 shadow-[0_1px_0_rgba(0,0,0,.04),0_20px_40px_-28px_rgba(0,0,0,.25)]}
+.card-dark{@apply bg-dark text-white rounded-xl2}
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-full bg-dark text-white px-5 py-2.5 text-sm font-medium transition hover:bg-black disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink}
+.btn-ghost{@apply inline-flex items-center justify-center gap-2 rounded-full bg-white border border-black/15 text-ink px-5 py-2.5 text-sm font-medium hover:bg-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-ink}
+.input{@apply w-full rounded-2xl border border-black/15 bg-white px-4 py-3 text-sm outline-none focus:border-ink focus:ring-2 focus:ring-black/10}
